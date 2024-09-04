@@ -1,6 +1,6 @@
 # What is it?
 
-`FindVanillaSprite` is a shared routine provided by UberASM. It's unclear whether the authors of UberASM wrote it themselves or forked it from another library. `FindVanillaSprite` searches for a sprite in the occupied sprite slots by its sprite number (e.g., `0E` for Brown "used" blocks).
+`FindVanillaSprite` is a shared routine provided by UberASM. It's unclear whether the authors of UberASM wrote it themselves or forked it from another library. `FindVanillaSprite` searches for a vanilla sprite in the occupied sprite slots by its sprite number (e.g., `0E` for Brown "used" blocks).
 
 ## How do I use it?
 
